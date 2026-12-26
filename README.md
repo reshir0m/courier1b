@@ -102,3 +102,7 @@ pytest
 - Track when the stream goes live, so `!uptime` works
 - Post the timed reminders
 - AI/ML features
+
+## License
+
+[MIT](LICENSE)
